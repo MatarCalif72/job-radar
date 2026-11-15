@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-08",
+ "updated": "2026-11-15",
  "companies": [
   {
    "name": "Apiiro",
    "ats": "greenhouse",
    "slug": "apiiro",
-   "jobs": 5,
+   "jobs": 4,
    "israel_jobs": 4
   },
   {
    "name": "AppsFlyer",
    "ats": "greenhouse",
    "slug": "appsflyer",
-   "jobs": 53,
-   "israel_jobs": 27
+   "jobs": 55,
+   "israel_jobs": 28
   },
   {
    "name": "Axonius",
    "ats": "greenhouse",
    "slug": "axonius",
-   "jobs": 21,
+   "jobs": 22,
    "israel_jobs": 7
   },
   {
@@ -34,70 +34,70 @@
    "ats": "greenhouse",
    "slug": "catonetworks",
    "jobs": 117,
-   "israel_jobs": 35
+   "israel_jobs": 37
   },
   {
    "name": "Cloudinary",
    "ats": "lever",
    "slug": "cloudinary",
-   "jobs": 9,
+   "jobs": 8,
    "israel_jobs": 5
   },
   {
    "name": "Connecteam",
    "ats": "greenhouse",
    "slug": "connecteam",
-   "jobs": 66,
+   "jobs": 57,
    "israel_jobs": 19
   },
   {
    "name": "Forter",
    "ats": "greenhouse",
    "slug": "forter",
-   "jobs": 25,
-   "israel_jobs": 9
+   "jobs": 19,
+   "israel_jobs": 7
   },
   {
    "name": "Gong",
    "ats": "greenhouse",
    "slug": "gongio",
-   "jobs": 84,
-   "israel_jobs": 11
+   "jobs": 89,
+   "israel_jobs": 14
   },
   {
    "name": "Guidde",
    "ats": "greenhouse",
    "slug": "guidde",
-   "jobs": 10,
-   "israel_jobs": 6
+   "jobs": 8,
+   "israel_jobs": 4
   },
   {
    "name": "Island",
    "ats": "greenhouse",
    "slug": "island",
-   "jobs": 37,
-   "israel_jobs": 11
+   "jobs": 20,
+   "israel_jobs": 1
   },
   {
    "name": "JFrog",
    "ats": "greenhouse",
    "slug": "jfrog",
-   "jobs": 73,
-   "israel_jobs": 21
+   "jobs": 75,
+   "israel_jobs": 20
   },
   {
    "name": "Moon Active",
    "ats": "ashby",
    "slug": "moonactive",
-   "jobs": 31,
-   "israel_jobs": 23
+   "jobs": 26,
+   "israel_jobs": 19
   },
   {
    "name": "NICE",
    "ats": "greenhouse",
    "slug": "nice",
-   "jobs": 118,
-   "israel_jobs": 12
+   "jobs": 117,
+   "israel_jobs": 9
   },
   {
    "name": "Optimove",
@@ -110,98 +110,98 @@
    "name": "Orca Security",
    "ats": "greenhouse",
    "slug": "orcasecurity",
-   "jobs": 13,
+   "jobs": 10,
    "israel_jobs": 4
   },
   {
    "name": "Pagaya",
    "ats": "greenhouse",
    "slug": "pagayais",
-   "jobs": 9,
-   "israel_jobs": 9
+   "jobs": 8,
+   "israel_jobs": 8
   },
   {
    "name": "Payoneer",
    "ats": "greenhouse",
    "slug": "payoneer",
-   "jobs": 99,
-   "israel_jobs": 22
+   "jobs": 100,
+   "israel_jobs": 23
   },
   {
    "name": "Redis",
    "ats": "ashby",
    "slug": "redis",
-   "jobs": 32,
+   "jobs": 28,
    "israel_jobs": 1
   },
   {
    "name": "Riskified",
    "ats": "greenhouse",
    "slug": "riskified",
-   "jobs": 37,
-   "israel_jobs": 13
+   "jobs": 42,
+   "israel_jobs": 17
   },
   {
    "name": "SafeBreach",
    "ats": "greenhouse",
    "slug": "safebreach",
-   "jobs": 8,
-   "israel_jobs": 3
+   "jobs": 4,
+   "israel_jobs": 2
   },
   {
    "name": "Salt Security",
    "ats": "greenhouse",
    "slug": "saltsecurity",
-   "jobs": 12,
-   "israel_jobs": 2
+   "jobs": 10,
+   "israel_jobs": 1
   },
   {
    "name": "Similarweb",
    "ats": "greenhouse",
    "slug": "similarweb",
-   "jobs": 58,
+   "jobs": 60,
    "israel_jobs": 26
   },
   {
    "name": "Taboola",
    "ats": "greenhouse",
    "slug": "taboola",
-   "jobs": 87,
-   "israel_jobs": 29
+   "jobs": 78,
+   "israel_jobs": 23
   },
   {
    "name": "Torq",
    "ats": "greenhouse",
    "slug": "torq",
-   "jobs": 15,
+   "jobs": 23,
    "israel_jobs": 1
   },
   {
    "name": "Transmit Security",
    "ats": "greenhouse",
    "slug": "transmitsecurity",
-   "jobs": 8,
-   "israel_jobs": 7
+   "jobs": 11,
+   "israel_jobs": 8
   },
   {
    "name": "Via",
    "ats": "greenhouse",
    "slug": "via",
-   "jobs": 177,
-   "israel_jobs": 12
+   "jobs": 176,
+   "israel_jobs": 11
   },
   {
    "name": "WalkMe",
    "ats": "lever",
    "slug": "walkme",
-   "jobs": 26,
+   "jobs": 25,
    "israel_jobs": 8
   },
   {
    "name": "Wiz",
    "ats": "greenhouse",
    "slug": "wizinc",
-   "jobs": 112,
+   "jobs": 110,
    "israel_jobs": 27
   },
   {
