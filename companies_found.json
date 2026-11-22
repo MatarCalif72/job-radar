@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-22",
  "companies": [
   {
    "name": "Apiiro",
@@ -13,14 +13,14 @@
    "ats": "greenhouse",
    "slug": "appsflyer",
    "jobs": 55,
-   "israel_jobs": 28
+   "israel_jobs": 26
   },
   {
    "name": "Axonius",
    "ats": "greenhouse",
    "slug": "axonius",
-   "jobs": 22,
-   "israel_jobs": 7
+   "jobs": 20,
+   "israel_jobs": 6
   },
   {
    "name": "Bluevine",
@@ -33,36 +33,43 @@
    "name": "Cato Networks",
    "ats": "greenhouse",
    "slug": "catonetworks",
-   "jobs": 117,
-   "israel_jobs": 37
+   "jobs": 121,
+   "israel_jobs": 39
   },
   {
    "name": "Cloudinary",
    "ats": "lever",
    "slug": "cloudinary",
-   "jobs": 8,
-   "israel_jobs": 5
+   "jobs": 5,
+   "israel_jobs": 2
   },
   {
    "name": "Connecteam",
    "ats": "greenhouse",
    "slug": "connecteam",
-   "jobs": 57,
-   "israel_jobs": 19
+   "jobs": 38,
+   "israel_jobs": 18
+  },
+  {
+   "name": "Fireblocks",
+   "ats": "greenhouse",
+   "slug": "fireblocks",
+   "jobs": 28,
+   "israel_jobs": 1
   },
   {
    "name": "Forter",
    "ats": "greenhouse",
    "slug": "forter",
-   "jobs": 19,
+   "jobs": 20,
    "israel_jobs": 7
   },
   {
    "name": "Gong",
    "ats": "greenhouse",
    "slug": "gongio",
-   "jobs": 89,
-   "israel_jobs": 14
+   "jobs": 82,
+   "israel_jobs": 11
   },
   {
    "name": "Guidde",
@@ -75,28 +82,28 @@
    "name": "Island",
    "ats": "greenhouse",
    "slug": "island",
-   "jobs": 20,
+   "jobs": 19,
    "israel_jobs": 1
   },
   {
    "name": "JFrog",
    "ats": "greenhouse",
    "slug": "jfrog",
-   "jobs": 75,
-   "israel_jobs": 20
+   "jobs": 78,
+   "israel_jobs": 19
   },
   {
    "name": "Moon Active",
    "ats": "ashby",
    "slug": "moonactive",
-   "jobs": 26,
-   "israel_jobs": 19
+   "jobs": 25,
+   "israel_jobs": 18
   },
   {
    "name": "NICE",
    "ats": "greenhouse",
    "slug": "nice",
-   "jobs": 117,
+   "jobs": 115,
    "israel_jobs": 9
   },
   {
@@ -110,106 +117,106 @@
    "name": "Orca Security",
    "ats": "greenhouse",
    "slug": "orcasecurity",
-   "jobs": 10,
+   "jobs": 13,
    "israel_jobs": 4
   },
   {
    "name": "Pagaya",
    "ats": "greenhouse",
    "slug": "pagayais",
-   "jobs": 8,
-   "israel_jobs": 8
+   "jobs": 7,
+   "israel_jobs": 7
   },
   {
    "name": "Payoneer",
    "ats": "greenhouse",
    "slug": "payoneer",
    "jobs": 100,
-   "israel_jobs": 23
+   "israel_jobs": 21
   },
   {
    "name": "Redis",
    "ats": "ashby",
    "slug": "redis",
-   "jobs": 28,
-   "israel_jobs": 1
+   "jobs": 29,
+   "israel_jobs": 2
   },
   {
    "name": "Riskified",
    "ats": "greenhouse",
    "slug": "riskified",
-   "jobs": 42,
-   "israel_jobs": 17
+   "jobs": 45,
+   "israel_jobs": 18
   },
   {
    "name": "SafeBreach",
    "ats": "greenhouse",
    "slug": "safebreach",
-   "jobs": 4,
-   "israel_jobs": 2
+   "jobs": 5,
+   "israel_jobs": 1
   },
   {
    "name": "Salt Security",
    "ats": "greenhouse",
    "slug": "saltsecurity",
-   "jobs": 10,
+   "jobs": 14,
    "israel_jobs": 1
   },
   {
    "name": "Similarweb",
    "ats": "greenhouse",
    "slug": "similarweb",
-   "jobs": 60,
-   "israel_jobs": 26
+   "jobs": 59,
+   "israel_jobs": 23
   },
   {
    "name": "Taboola",
    "ats": "greenhouse",
    "slug": "taboola",
-   "jobs": 78,
-   "israel_jobs": 23
+   "jobs": 57,
+   "israel_jobs": 12
   },
   {
    "name": "Torq",
    "ats": "greenhouse",
    "slug": "torq",
-   "jobs": 23,
+   "jobs": 30,
    "israel_jobs": 1
   },
   {
    "name": "Transmit Security",
    "ats": "greenhouse",
    "slug": "transmitsecurity",
-   "jobs": 11,
-   "israel_jobs": 8
+   "jobs": 10,
+   "israel_jobs": 7
   },
   {
    "name": "Via",
    "ats": "greenhouse",
    "slug": "via",
-   "jobs": 176,
+   "jobs": 173,
    "israel_jobs": 11
   },
   {
    "name": "WalkMe",
    "ats": "lever",
    "slug": "walkme",
-   "jobs": 25,
-   "israel_jobs": 8
+   "jobs": 27,
+   "israel_jobs": 9
   },
   {
    "name": "Wiz",
    "ats": "greenhouse",
    "slug": "wizinc",
-   "jobs": 110,
-   "israel_jobs": 27
+   "jobs": 107,
+   "israel_jobs": 30
   },
   {
    "name": "Yotpo",
    "ats": "greenhouse",
    "slug": "yotpo",
-   "jobs": 19,
-   "israel_jobs": 7
+   "jobs": 16,
+   "israel_jobs": 6
   }
  ]
 }
